@@ -195,6 +195,8 @@
                   Chase Distance (40):<br><input type="text" name="40" size="10"><br>
                   Casting Resist Diff (43):<br><input type="text" name="43" size="10"><br>
                   Counter Avoid Damage (44):<br><input type="text" name="44" size="10"><br>
+				  Corpse Camper (108):<br/><input type="text" name="108" size="10"><br/>
+
                 </td>
                 <td valign="top" align="left">
                   <input type="checkbox" name="6" value="6,1^"> Triple Attack (6)<br>
@@ -203,7 +205,10 @@
                   <input type="checkbox" name="9" value="9,1^"> Bane Attack (9)<br>
                   <input type="checkbox" name="8" value="8,1^"> Dual Wield (8)<br>
                   <input type="checkbox" name="11" value="11,1^"> Ranged Attack (11)<br>
+				  <input type="checkbox" name="101" value="101,1^"> Do Not Equip Items (101)<br>
                   <input type="checkbox" name="12" value="12,1^"> Unslowable (12)<br>
+				  <input type="checkbox" name="109" value="109,1^"> Reverse Slow (109)<br>
+                  <input type="checkbox" name="110" value="110,1^"> Immune to Haste (110)<br>
                   <input type="checkbox" name="13" value="13,1^"> Unmezable (13)<br>
                   <input type="checkbox" name="14" value="14,1^"> Uncharmable (14)<br>
                   <input type="checkbox" name="15" value="15,1^"> Unstunable (15)<br>
@@ -212,9 +217,12 @@
                   <input type="checkbox" name="31" value="31,1^"> Unpacifiable (31)<br>
                   <input type="checkbox" name="18" value="18,1^"> Immune to Dispell (18)<br>
                   <input type="checkbox" name="35" value="35,1^"> No Harm from Players (35)<br>
+				  <input type="checkbox" name="104" value="104,1^"> Warrior Skills (104)<br>
+				  <input type="checkbox" name="113" value="113,1^"> Block handins if KOS (113)<br/>
                   <input type="checkbox" name="39" value="39,1^"> Disable Melee (39)<br>
+				  <input type="checkbox" name="107" value="107,1^"> PC Deathblow Creates Corpse (107)<br/>
                   <input type="checkbox" name="42" value="42,1^"> Ignore Root Aggro (42)<br>
-                </td>
+               </td>
                 <td valign="top" align="left">
                   <input type="checkbox" name="26" value="26,1^"> Resist Ranged Spells (26)<br>
                   <input type="checkbox" name="28" value="28,1^"> Immune to Taunt (28)<br>
@@ -223,16 +231,22 @@
                   <input type="checkbox" name="21" value="21,1^"> Immune to Fleeing (21)<br>
                   <input type="checkbox" name="23" value="23,1^"> Immune to non-Magical Melee (23)<br>
                   <input type="checkbox" name="22" value="22,1^"> Immune to non-Bane Melee (22)<br>
+				  <input type="checkbox" name="111" value="111,1^"> Immune to Disarm (111)<br>
+                  <input type="checkbox" name="112" value="112,1^"> Immune to Riposte (112)<br>
                   <input type="checkbox" name="24" value="24,1^"> Will Not Aggro (24)<br>
                   <input type="checkbox" name="25" value="25,1^"> Immune to Aggro (25)<br>
                   <input type="checkbox" name="27" value="27,1^"> See through Feign Death (27)<br>
                   <input type="checkbox" name="npc_aggro" value="1"> Can Aggro NPCs<br>
                   <input type="checkbox" name="30" value="30,1^"> Does NOT buff/heal friends (30)<br>
                   <input type="checkbox" name="36" value="36,1^"> Always Flee (36)<br>
+				  <input type="checkbox" name="105" value="105,1^"> Always Flee if Low Con (105)<br/>
                   <input type="checkbox" name="38" value="38,1^"> Allow Beneficial (38)<br>
                   <input type="checkbox" name="41" value="41,1^"> Allow Tank (41)<br>
                   <input type="checkbox" name="45" value="45,1^"> Prox Aggro (45)<br>
                   <input type="checkbox" name="46" value="46,1^"> Immune to Ranged Attacks (46)<br>
+				  <input type="checkbox" name="102" value="102,1^"> Permaroot Flee (102)<br/>
+				  <input type="checkbox" name="106" value="106,1^"> No Loitering (106)<br/>
+				  <input type="checkbox" name="103" value="103,1^"> Always Call for Help (103)<br>
                 </td>
               </tr>
             </table>

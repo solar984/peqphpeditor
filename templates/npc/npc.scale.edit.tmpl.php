@@ -135,6 +135,7 @@
                   Chase Distance (40):<br><input type="text" name="40" size="10" value="<?echo (isset($specabilcont[40])) ? $specabilcont[40] : "";?>"><br>
                   Casting Resist Diff (43):<br><input type="text" name="43" size="10" value="<?echo (isset($specabilcont[43])) ? $specabilcont[43] : "";?>"><br>
                   Counter Avoid Damage (44):<br><input type="text" name="44" size="10" value="<?echo (isset($specabilcont[44])) ? $specabilcont[44] : "";?>"><br>
+				  Corpse Camper (108):<br><input type="text" name="108" size="10" value="<?echo (isset($specabilcont[108])) ? $specabilcont[108] : "";?>"><br>
                 </td>
                 <td valign="top" align="left">
                   <input type="checkbox" name="6" value="6,1^"<?echo ($specabil[6] == 1) ? " checked" : "";?>> Triple Attack (6)<br>
@@ -143,7 +144,10 @@
                   <input type="checkbox" name="9" value="9,1^"<?echo ($specabil[9] == 1) ? " checked" : "";?>> Bane Attack (9)<br>
                   <input type="checkbox" name="8" value="8,1^"<?echo ($specabil[8] == 1) ? " checked" : "";?>> Dual Wield (8)<br>
                   <input type="checkbox" name="11" value="11,1^"<?echo ($specabil[11] == 1) ? " checked" : "";?>> Ranged Attack (11)<br>
+				  <input type="checkbox" name="101" value="101,1^"<?echo ($specabil[101] == 1) ? "checked" : "";?>> Do Not Equip Items (101)<br/>
                   <input type="checkbox" name="12" value="12,1^"<?echo ($specabil[12] == 1) ? " checked" : "";?>> Unslowable (12)<br>
+				  <input type="checkbox" name="109" value="109,1^"<?echo ($specabil[109] == 1) ? "checked" : "";?>> Reverse Slow (109)<br/>
+                  <input type="checkbox" name="110" value="110,1^"<?echo ($specabil[110] == 1) ? "checked" : "";?>> Immune to Haste (110)<br/>
                   <input type="checkbox" name="13" value="13,1^"<?echo ($specabil[13] == 1) ? " checked" : "";?>> Unmezable (13)<br>
                   <input type="checkbox" name="14" value="14,1^"<?echo ($specabil[14] == 1) ? " checked" : "";?>> Uncharmable (14)<br>
                   <input type="checkbox" name="15" value="15,1^"<?echo ($specabil[15] == 1) ? " checked" : "";?>> Unstunable (15)<br>
@@ -152,7 +156,10 @@
                   <input type="checkbox" name="31" value="31,1^"<?echo ($specabil[31] == 1) ? " checked" : "";?>> Unpacifiable (31)<br>
                   <input type="checkbox" name="18" value="18,1^"<?echo ($specabil[18] == 1) ? " checked" : "";?>> Immune to Dispell (18)<br>
                   <input type="checkbox" name="35" value="35,1^"<?echo ($specabil[35] == 1) ? " checked" : "";?>> No Harm from Players (35)<br>
+				  <input type="checkbox" name="104" value="104,1^"<?echo ($specabil[104] == 1) ? "checked" : "";?>> Use Warrior Skills (104)<br/>
+                  <input type="checkbox" name="113" value="113,1^"<?echo ($specabil[113] == 1) ? "checked" : "";?>> Block handins if KOS (113)<br/>
                   <input type="checkbox" name="39" value="39,1^"<?echo ($specabil[39] == 1) ? " checked" : "";?>> Disable Melee (39)<br>
+				  <input type="checkbox" name="107" value="107,1^"<?echo ($specabil[107] == 1) ? "checked" : "";?>> PC Deathblow Leaves Corpse (107)</label><br/>
                   <input type="checkbox" name="42" value="42,1^"<?echo ($specabil[42] == 1) ? " checked" : "";?>> Ignore Root Aggro (42)<br>
                 </td>
                 <td valign="top" align="left">
@@ -163,15 +170,22 @@
                   <input type="checkbox" name="21" value="21,1^"<?echo ($specabil[21] == 1) ? " checked" : "";?>> Immune to Fleeing (21)<br>
                   <input type="checkbox" name="23" value="23,1^"<?echo ($specabil[23] == 1) ? " checked" : "";?>> Immune to non-Magical Melee (23)<br>
                   <input type="checkbox" name="22" value="22,1^"<?echo ($specabil[22] == 1) ? " checked" : "";?>> Immune to non-Bane Melee (22)<br>
+				  <input type="checkbox" name="111" value="111,1^"<?echo ($specabil[111] == 1) ? "checked" : "";?>> Immune to Disarm (111)<br/>
+                  <input type="checkbox" name="112" value="112,1^"<?echo ($specabil[112] == 1) ? "checked" : "";?>> Immune to Riposte (112)<br/>
                   <input type="checkbox" name="24" value="24,1^"<?echo ($specabil[24] == 1) ? " checked" : "";?>> Will Not Aggro (24)<br>
                   <input type="checkbox" name="25" value="25,1^"<?echo ($specabil[25] == 1) ? " checked" : "";?>> Immune to Aggro (25)<br>
                   <input type="checkbox" name="27" value="27,1^"<?echo ($specabil[27] == 1) ? " checked" : "";?>> See through Feign Death (27)<br>
+                  <input type="checkbox" name="npc_aggro" value="1"<?echo ($npc_aggro == 1) ? " checked" : "";?>> Can Aggro NPCs<br>
                   <input type="checkbox" name="30" value="30,1^"<?echo ($specabil[30] == 1) ? " checked" : "";?>> Does NOT buff/heal friends (30)<br>
                   <input type="checkbox" name="36" value="36,1^"<?echo ($specabil[36] == 1) ? " checked" : "";?>> Always Flee (36)<br>
+				  <input type="checkbox" name="105" value="105,1^"<?echo ($specabil[105] == 1) ? "checked" : "";?>> Always Flee if Low Con (105)<br/>
                   <input type="checkbox" name="38" value="38,1^"<?echo ($specabil[38] == 1) ? " checked" : "";?>> Allow Beneficial (38)<br>
                   <input type="checkbox" name="41" value="41,1^"<?echo ($specabil[41] == 1) ? " checked" : "";?>> Allow Tank (41)<br>
                   <input type="checkbox" name="45" value="45,1^"<?echo ($specabil[45] == 1) ? " checked" : "";?>> Prox Aggro (45)<br>
                   <input type="checkbox" name="46" value="46,1^"<?echo ($specabil[46] == 1) ? " checked" : "";?>> Immune to Ranged Attacks (46)<br>
+				  <input type="checkbox" name="102" value="102,1^"<?echo ($specabil[102] == 1) ? "checked" : "";?>> Permaroot Flee (102)<br/>
+                  <input type="checkbox" name="106" value="106,1^"<?echo ($specabil[106] == 1) ? "checked" : "";?>> No Loitering (106)<br/>
+				  <input type="checkbox" name="103" value="103,1^"<?echo ($specabil[103] == 1) ? "checked" : "";?>> Always Call for Help (103)<br/>
                   <input type="checkbox" name="34" value="34,1^"<?echo ($specabil[34] == 1) ? " checked" : "";?>> Destructible Object (34)<br>
                 </td>
               </tr>

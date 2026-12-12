@@ -98,6 +98,7 @@
                   Chase Distance (40):<br><input type="text" name="40" size="10"><br>
                   Casting Resist Diff (43):<br><input type="text" name="43" size="10"><br>
                   Counter Avoid Damage (44):<br><input type="text" name="44" size="10"><br>
+				  Corpse Camper (108):<br/><input type="text" name="108" size="10"><br/>
                 </td>
                 <td valign="top" align="left">
                   <input type="checkbox" name="6" value="6,1^"> Triple Attack (6)<br>
@@ -106,6 +107,7 @@
                   <input type="checkbox" name="9" value="9,1^"> Bane Attack (9)<br>
                   <input type="checkbox" name="8" value="8,1^"> Dual Wield (8)<br>
                   <input type="checkbox" name="11" value="11,1^"> Ranged Attack (11)<br>
+				  <input type="checkbox" name="101" value="101,1^"> Do Not Equip Items (101)<br>
                   <input type="checkbox" name="12" value="12,1^"> Unslowable (12)<br>
                   <input type="checkbox" name="13" value="13,1^"> Unmezable (13)<br>
                   <input type="checkbox" name="14" value="14,1^"> Uncharmable (14)<br>
@@ -126,15 +128,22 @@
                   <input type="checkbox" name="21" value="21,1^"> Immune to Fleeing (21)<br>
                   <input type="checkbox" name="23" value="23,1^"> Immune to non-Magical Melee (23)<br>
                   <input type="checkbox" name="22" value="22,1^"> Immune to non-Bane Melee (22)<br>
+				  <input type="checkbox" name="111" value="111,1^"> Immune to Disarm (111)<br>
+                  <input type="checkbox" name="112" value="112,1^"> Immune to Riposte (112)<br>
                   <input type="checkbox" name="24" value="24,1^"> Will Not Aggro (24)<br>
                   <input type="checkbox" name="25" value="25,1^"> Immune to Aggro (25)<br>
                   <input type="checkbox" name="27" value="27,1^"> See through Feign Death (27)<br>
+                  <input type="checkbox" name="npc_aggro" value="1"> Can Aggro NPCs<br>
                   <input type="checkbox" name="30" value="30,1^"> Does NOT buff/heal friends (30)<br>
                   <input type="checkbox" name="36" value="36,1^"> Always Flee (36)<br>
+				  <input type="checkbox" name="105" value="105,1^"> Always Flee if Low Con (105)<br/>
                   <input type="checkbox" name="38" value="38,1^"> Allow Beneficial (38)<br>
                   <input type="checkbox" name="41" value="41,1^"> Allow Tank (41)<br>
                   <input type="checkbox" name="45" value="45,1^"> Prox Aggro (45)<br>
                   <input type="checkbox" name="46" value="46,1^"> Immune to Ranged Attacks (46)<br>
+				  <input type="checkbox" name="102" value="102,1^"> Permaroot Flee (102)<br/>
+				  <input type="checkbox" name="106" value="106,1^"> No Loitering (106)<br/>
+				  <input type="checkbox" name="103" value="103,1^"> Always Call for Help (103)<br>
                   <input type="checkbox" name="34" value="34,1^"> Destructible Object (34)<br>
                 </td>
               </tr>
